@@ -1,0 +1,95 @@
+@import url('./fonts.css');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    h1, h2, h3, h4, h5, h6 {
+        @apply font-header-text;
+    }
+    .topbar-padding {
+        @apply  px-4 py-1 lg:px-6 lg:py-2;
+    }
+    .body-container {
+        @apply px-body-sm md:px-body-md lg:px-body-lg xl:px-body-xl;
+    }
+    .body-header-style {
+        @apply my-4 lg:my-8 text-center font-extrabold text-balance leading-none tracking-tight text-primary-900 md:text-2xl lg:text-3xl dark:text-primary-300;
+    }
+    .body-description-style {
+        @apply my-2 lg:my-4 text-center italic leading-none tracking-tight dark:text-primary-100;
+    }
+    .body-author-style {
+        @apply my-1 lg:my-2 mb-2 lg:mb-4 text-center text-xs italic leading-none tracking-tight dark:text-primary-100;
+    }
+    .body-button-solid-style {
+        @apply text-white bg-secondary-700 hover:bg-secondary-800 focus:ring-4 focus:ring-secondary-300 font-medium rounded-lg text-sm px-5 py-2.5 me-2 mb-2 dark:bg-secondary-600 dark:hover:bg-secondary-700 focus:outline-none dark:focus:ring-secondary-800
+    }
+    .body-button-outline-style {
+        @apply text-secondary-700 hover:text-white border border-secondary-700 hover:bg-secondary-800 focus:ring-4 focus:outline-none focus:ring-secondary-300 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2 dark:border-secondary-500 dark:text-secondary-500 dark:hover:text-white dark:hover:bg-secondary-500 dark:focus:ring-secondary-800
+    }
+    .body-button-pill-style {
+        @apply text-white bg-secondary-700 hover:bg-secondary-800 focus:outline-none focus:ring-4 focus:ring-secondary-300 font-medium rounded-full text-sm px-5 py-2.5 text-center me-2 mb-2 dark:bg-secondary-600 dark:hover:bg-secondary-700 dark:focus:ring-secondary-800
+    }
+    .body-button-shadow-style {
+        @apply text-white bg-gradient-to-r from-secondary-500 via-secondary-600 to-secondary-700 hover:bg-gradient-to-br focus:ring-4 focus:outline-none focus:ring-secondary-300 dark:focus:ring-secondary-800 shadow-lg shadow-secondary-500/50 dark:shadow-lg dark:shadow-secondary-800/80 font-medium rounded-lg text-sm px-5 py-2.5 text-center me-2 mb-2
+    }
+    .nav-active {
+        @apply font-extrabold hover:underline;
+    }
+    .link-style {
+       @apply text-amber-700 dark:text-amber-300 font-sans text-sm font-normal; 
+    }
+    .text-style {
+        @apply text-gray-900 dark:text-white block text-sm antialiased leading-normal font-sans;
+    }
+    .bg-style {
+        @apply bg-white dark:bg-gray-900;
+    }
+    .link-style-reverse {
+       @apply font-bold text-amber-300 dark:text-amber-700 block font-sans text-sm antialiased leading-normal; 
+    }
+    .link-button {
+        @apply link-style align-middle select-none font-sans font-bold text-center uppercase transition-all disabled:opacity-50 disabled:shadow-none disabled:pointer-events-none text-xs py-3 px-6 rounded-lg shadow-gray-900/10 hover:shadow-gray-900/20 focus:opacity-[0.85] active:opacity-[0.85] active:shadow-none block bg-primary-900/10 dark:bg-secondary-900/10 shadow-none hover:scale-105 hover:shadow-none focus:scale-105 focus:shadow-none active:scale-100;
+    }
+    .text-style-reverse {
+        @apply text-white dark:text-gray-900 block font-sans text-sm antialiased font-normal leading-normal;
+    }
+    .bg-style-reversed {
+        @apply bg-gray-900 dark:bg-white
+    }
+    .body-style {
+        @apply font-main-text bg-white dark:bg-gray-900 min-h-screen w-full;
+    }
+    .section-style {
+        @apply bg-white dark:bg-gray-900 w-full;
+    }
+    .section-shadow {
+        @apply shadow-sm shadow-gray-200;
+    }
+    .clippath-div-style {
+        @apply drop-shadow-lg shadow-gray-200 w-full;
+    }
+    .hero-style {
+        @apply grid place-items-center bg-cover w-full h-20 md:h-48 lg:h-64 xl:h-80 z-0;
+    }
+    .hero-header-style {
+        @apply my-4 lg:my-8 text-center font-extrabold leading-none tracking-tight text-primary-300 dark:text-primary-100 md:text-2xl lg:text-3xl;
+    }
+    .backdrop-style {
+        @apply h-full w-full text-primary-100 dark:text-primary-900 grid place-items-center backdrop-blur-sm backdrop-brightness-50;
+    }
+    .div-style {
+        @apply mx-auto w-full py-4 lg:py-8 dark:text-white text-pretty overflow-x-clip;
+    }
+    .body-center-style {
+        @apply mx-auto grid min-h-screen place-items-center;
+    }
+    .div-center-style {
+        @apply mx-auto grid place-items-center;
+    }
+}
+
+.infinite-scroller:hover {
+    animation-play-state: paused
+}

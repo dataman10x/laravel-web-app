@@ -1,0 +1,163 @@
+@import '../../../../vendor/filament/filament/resources/css/theme.css';
+
+body {
+    @apply !text-gray-950 !bg-gray-50 dark:!text-gray-50;
+}
+
+span sup {
+    @apply place-self-end align-top;
+}
+
+.fi-btn, .fi-ms-btn {
+    @apply text-secondary-100  bg-secondary-800 dark:!text-secondary-950 dark:!bg-secondary-100 
+    hover:text-secondary-900 hover:!bg-secondary-200 hover:dark:!text-secondary-200 hover:dark:!bg-secondary-950
+        w-auto flex justify-center m-1 lg:m-2;
+}
+
+.fi-badge {
+    @apply w-auto flex items-center ring-1 ring-inset text-accent-50  bg-accent-700 dark:!text-accent-950 dark:!bg-accent-100
+}
+
+.fi-link span, .fi-link svg {
+    @apply text-secondary-800 dark:!text-secondary-100;
+}
+
+.fi-sidebar {
+    @apply z-50;
+}
+
+.fi-sidebar, .fi-sidebar header {
+    @apply !bg-primary-50 dark:!bg-primary-950 w-20;
+}
+
+.fi-sidebar-open {
+    @apply  w-64;
+}
+
+.fi-sidebar-header {
+    @apply bg-primary-50/85 !ring-0 !shadow-none;
+}
+
+.fi-logo {
+    @apply !text-primary-800 dark:!text-primary-100;
+}
+
+.fi-color-success {
+    @apply text-green-800 dark:text-green-300;
+}
+
+.fi-topbar {
+    @apply w-full;
+}
+
+.fi-topbar nav {
+    @apply !bg-gray-950 !ring-0 !shadow-none;
+}
+
+.fi-sidebar-item a, .fi-sidebar-item svg {
+    @apply font-bold flex text-accent-700 dark:text-accent-300 hover:text-accent-300 hover:dark:text-accent-800 font-sans text-sm antialiased leading-normal; 
+}
+
+.fi-sidebar-item-active svg, .fi-sidebar-item-active a {
+    @apply text-accent-200 dark:text-accent-700 hover:text-accent-300 hover:dark:text-accent-800;
+}
+
+/* .fi-sidebar-item-active a {
+    @apply !bg-gray-950 dark:!text-secondary-500;
+} */
+
+.fi-sidebar-group-label {
+    @apply text-primary-900/90 dark:text-primary-100/90;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button .fi-sidebar-item-label {
+    @apply  !text-primary-200 dark:!text-primary-700 hover:!text-primary-300 hover:dark:!text-primary-800;
+}
+
+.fi-sidebar-item-button {
+    @apply  hover:!bg-secondary-200 hover:dark:!bg-primary-900/40;
+}
+
+.fi-sidebar-item-active .fi-sidebar-item-button {
+    @apply bg-secondary-700 dark:bg-primary-200 hover:!bg-secondary-800 hover:dark:!bg-primary-300;
+}
+
+.fi-header-heading{
+    @apply text-primary-800 dark:text-primary-200 mb-1 lg:mb-2;
+}
+
+.fi-section-header-heading, .fi-ta-header-heading {
+    @apply !text-secondary-500;
+}
+
+.fi-breadcrumbs li a {
+    @apply font-bold text-amber-700 dark:text-amber-300 block font-sans text-sm antialiased leading-normal; 
+}
+
+span {
+    @apply flex;
+}
+
+.fi-ta-table > thead > tr { 
+    @apply divide-x divide-gray-200 dark:divide-white/5;
+}
+ 
+.fi-ta-row {
+    @apply divide-x divide-gray-200 dark:divide-white/5 hover:dark:bg-gray-800;
+}
+ 
+.fi-ta-ctn {
+    @apply block;
+} 
+ 
+.fi-input-wrp, .fi-select-input {
+    @apply bg-no-repeat;
+}
+ 
+.fi-input-wrp {
+    @apply bg-transparent;
+}
+ 
+.fi-page {
+    @apply min-h-lvh;
+}
+
+.fi-simple-page {
+    @apply mx-auto md:w-2/3 pt-3 md:pt-8 md:grid md:place-items-center;
+}
+
+.fi-simple-page section {
+    @apply !w-full;
+}
+
+.fi-simple-main {
+    @apply mx-auto w-full sm:!max-w-lg md:!max-w-xl lg:!max-w-3xl sm:!px-4;
+}
+
+.fi-main-ctn {
+    @apply w-full bg-gray-300 dark:bg-gray-700;
+}
+
+.fi-page section {
+    @apply mx-auto ps-body-lg;
+}
+
+.fi-section {
+    @apply mt-1 lg:mt-2;
+}
+
+.fi-wi-widget .fi-section {
+    @apply bg-gray-100 dark:bg-gray-800;
+}
+
+.fi-wi-widget .fi-section .fi-section-content-ctn {
+    @apply -ms-14 lg:-ms-12;
+}
+
+.fi-icon-btn-icon {
+    @apply opacity-0;
+}
+
+button .fi-icon-btn-icon {
+    @apply opacity-100;
+}

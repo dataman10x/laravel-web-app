@@ -1,0 +1,35 @@
+@font-face {
+    font-family: 'MainFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/MainFont/BaarMetanoia.ttf");
+}
+
+@font-face {
+    font-family: 'HeaderFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/HeaderFont/Outfit-ExtraBold.ttf");
+}
+
+@font-face {
+    font-family: 'HandwrittenFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/HandwrittenFont/Italianno-Regular.ttf");
+}
+
+@font-face {
+    font-family: 'SignatureFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/SignatureFont/LoveLight-Regular.ttf");
+}
+
+@font-face {
+    font-family: 'DropCapSingleFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/DropCapSingleFont/Alexandria.otf");
+}
+
+@font-face {
+    font-family: 'DropCapLineFont';
+    font-display: auto;
+    src: url("../../public_html/fonts/DropCapLineFont/Monoton-Regular.ttf");
+}
